@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootstrap</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container-xxl">
+      <div class="row">
+        <div class="col">
+          <nav class="navbar navbar-expand-lg bg-light">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="#">
+                <img src="images/logo (1).png" alt="" />
+              </a>
+              <nav class="navbar d-none d-lg-flex bg-light">
+                <div class="container-fluid">
+                  <form class="d-flex" id="mereSearch">
+                    <input
+                      class="form-control me-2 text-white"
+                      type="search"
+                      placeholder="What do you want to learn?"
+                      aria-label="Search"
+                    />
+                    <span><i class="fa-solid fa-magnifying-glass"></i></span>
+                  </form>
+                </div>
+              </nav>
+
+              <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                  <li class="nav-item dropdown">
+                    <a
+                      class="nav-link dropdown-toggle"
+                      href="#"
+                      id="navbarDropdown"
+                      role="button"
+                      data-bs-toggle="dropdown"
+                      aria-expanded="false"
+                    >
+                      Tutorials
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                      <li><a class="dropdown-item" href="#">Action</a></li>
+                      <li>
+                        <a class="dropdown-item" href="#">Another action</a>
+                      </li>
+                      <li><hr class="dropdown-divider" /></li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          >Something else here</a
+                        >
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="nav-item dropdown">
+                    <a
+                      class="nav-link dropdown-toggle"
+                      href="#"
+                      id="navbarDropdown"
+                      role="button"
+                      data-bs-toggle="dropdown"
+                      aria-expanded="false"
+                    >
+                      Examples
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                      <li><a class="dropdown-item" href="#">Action</a></li>
+                      <li>
+                        <a class="dropdown-item" href="#">Another action</a>
+                      </li>
+                      <li><hr class="dropdown-divider" /></li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          >Something else here</a
+                        >
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="nav-item dropdown">
+                    <a
+                      class="nav-link dropdown-toggle"
+                      href="#"
+                      id="navbarDropdown"
+                      role="button"
+                      data-bs-toggle="dropdown"
+                      aria-expanded="false"
+                    >
+                      Interview Questions
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                      <li><a class="dropdown-item" href="#">Action</a></li>
+                      <li>
+                        <a class="dropdown-item" href="#">Another action</a>
+                      </li>
+                      <li><hr class="dropdown-divider" /></li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          >Something else here</a
+                        >
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Quizzes</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Login</a>
+                  </li>
+                </ul>
+                <form class="d-flex">
+                  <input
+                    class="form-control me-3 ms-2"
+                    id="meraSearch2"
+                    type="search"
+                    placeholder="Subscribe PRO"
+                    aria-label="Search"
+                  />
+                  <button class="btn btn-outline-success" type="submit">
+                    <i class="fa-solid fa-globe"></i>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </div>
+    <!-- hero section starts here -->
+    <div class="container-xxl">
+      <div class="row">
+        <div
+          class="col-12 col-lg-6 order-2 order-lg-1 d-flex align-items-center justify-content-center flex-column"
+          id="parent-hero"
+        >
+          <button class="btn-hero">CREATING</button>
+          <p id="hero-para-second">
+            A Value Addition <br />
+            To Your Learning <br />
+            Graph
+          </p>
+          <p id="hero-para-third">
+            Choose from 130,000 online video courses with new <br />
+            additions published every month.
+          </p>
+          <button type="button" class="btn" id="hero-second-button">
+            Get Started Now
+          </button>
+        </div>
+        <div class="col-12 col-lg-6 order-1 order-lg-2" id="heroImage">
+          <img src="images/heroImage.png" alt="" />
+        </div>
+      </div>
+    </div>
+    <!-- Features section starts here -->
+    <div class="container-xxl">
+      <div class="row">
+        <div
+          class="col-12 d-flex align-items-center justify-content-center flex-column"
+        >
+          <p id="features-para-first">Features</p>
+          <p id="features-para-second">
+            A Value Addition To Your Learning Graph
+          </p>
+          <p class="features-para">
+            Choose from 130,000 online video courses with new
+          </p>
+          <p class="features-para">additions published every month.</p>
+        </div>
+      </div>
+    </div>
+    <!-- features ke below cards starts here -->
+    <div class="container-xxl">
+      <div class="row mt-5">
+       <div class="col-12 col-md-6 col-lg-4 ps-5">
+            <div class="card" style="width: 17rem;">
+            <div class="card-body">
+            <h5 class="card-title">
+               <div class="award-circle">
+                <img src="images/award 1.png" alt="">
+               </div>
+            </h5>
+             <h6 class="card-subtitle mb-2 ms-3 mt-4 fs-5">Certified Courses</h6>
+             <p class="card-text ms-3">Choose from 100+ categories with innovating new ideas via scientific learning process.</p>
+            </div>
+            </div>
+       </div>
+      <div class="col-12 col-md-6 col-lg-4 ps-5">
+            <div class="card" style="width: 17rem;">
+            <div class="card-body">
+            <h5 class="card-title">
+               <div class="award-circle">
+                <img src="images/Frame.png" alt="">
+               </div>
+            </h5>
+             <h6 class="card-subtitle mb-2 ms-3 mt-4 fs-5">Certified Courses</h6>
+             <p class="card-text ms-3">Choose from 100+ categories with innovating new ideas via scientific learning process.</p>
+            </div>
+            </div>
+       </div>
+       <div class="col-12 col-md-6 col-lg-4 ps-5">
+            <div class="card" style="width: 17rem;">
+            <div class="card-body">
+            <h5 class="card-title">
+               <div class="award-circle">
+                <img src="images/Vector.png" alt="">
+               </div>
+            </h5>
+             <h6 class="card-subtitle mb-2 ms-3 mt-4 fs-5">Certified Courses</h6>
+             <p class="card-text ms-3">Choose from 100+ categories with innovating new ideas via scientific learning process.</p>
+            </div>
+            </div>
+       </div>
+     
+        </div>
+      </div>
+      <!-- explore wide range section starts here -->
+       <div class="container-xxl">
+        <div class="row">
+            <div class="col-12 col-lg-6 order-2 order-lg-1 d-flex align-items-center justify-content-center flex-column mt-5">
+                <p id="explore-first-para">Explore wide range of categories</p>
+                <p id="explore-second-para">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Augue  <br> west volutpat mauris arcu sed mi ac nec. Nullam nec fringilla <br> netus donec pellentesque.</p>
+                <p class="explore-third-para">
+                   <span class="explore-div d-flex align-items-center justify-content-center ms-3"><i class="fa-solid fa-check"></i></span>
+                    <span class="ms-3">Quis justo sit vitae quam odio velit mattis.</span>
+                
+                </p>
+                 <p class="explore-third-para">
+                   <span class="explore-div d-flex align-items-center justify-content-center ms-3"><i class="fa-solid fa-check"></i></span>
+                    <span class="ms-3">Quis justo sit vitae quam odio velit mattis.</span>
+                
+                </p>
+                 <p class="explore-third-para">
+                   <span class="explore-div d-flex align-items-center justify-content-center ms-3"><i class="fa-solid fa-check"></i></span>
+                    <span class="ms-3">Quis justo sit vitae quam odio velit mattis.</span>
+                
+                </p>
+                  <button type="button" class="btn mt-5" id="explore-button" >
+            Explore All Courses
+          </button>
+            </div>
+             <div id="eclipse-second-large" class="col-12 col-lg-6 order-1 order-lg-2">
+                 <img src="images/exploreImage.png" alt=""> 
+             </div>
+        </div>
+       </div>
+       <!-- four cards section starts here -->
+        <div class="container-xxl">
+          <div class="row d-flex align-items-center justify-content-center" >
+            <div class="col-12 col-md-6 col-lg-3 ">
+               <div class="card" style="width: 17rem;">
+            <div class="card-body">
+            <h5 class="card-title">
+               <div class="award-circle">
+                <img src="images/fourCardsImage.png" alt="">
+               </div>
+            </h5>
+             <h6 class="card-subtitle mb-2 ms-3 mt-4 fs-5">Learn Ethical Hacking for Beginners</h6>
+             <p class="card-text ms-3">Learn Ethical Hacking from scratch & All 5 phases of Penetration Testing.</p>
+             <button class="four-cards-button">Get Started <span><i class="fa-solid fa-arrow-right"></i></span></button>
+            </div>
+            </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+               <div class="card" style="width: 17rem;">
+            <div class="card-body">
+            <h5 class="card-title">
+               <div class="award-circle">
+                <img src="images/fourCardsImage.png" alt="">
+               </div>
+            </h5>
+             <h6 class="card-subtitle mb-2 ms-3 mt-4 fs-5">Data Structures & Algorithms Course</h6>
+             <p class="card-text ms-3">Learn Ethical Hacking from scratch & All 5 phases of Penetration Testing.</p>
+             <button class="four-cards-button">Get Started <span><i class="fa-solid fa-arrow-right"></i></span></button>
+            </div>
+            </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+               <div class="card" style="width: 17rem;">
+            <div class="card-body">
+            <h5 class="card-title">
+               <div class="award-circle">
+                <img src="images/fourCardsImage.png" alt="">
+               </div>
+            </h5>
+             <h6 class="card-subtitle mb-2 ms-3 mt-4 fs-5">Front-End Web Development Course</h6>
+             <p class="card-text ms-3">Learn Ethical Hacking from scratch & All 5 phases of Penetration Testing.</p>
+             <button class="four-cards-button">Get Started <span><i class="fa-solid fa-arrow-right"></i></span></button>
+            </div>
+            </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+               <div class="card" style="width: 17rem;">
+            <div class="card-body">
+            <h5 class="card-title">
+               <div class="award-circle">
+                <img src="images/fourCardsImage.png" alt="">
+               </div>
+            </h5>
+             <h6 class="card-subtitle mb-2 ms-3 mt-4 fs-5">Google Analytics Mastery Course</h6>
+             <p class="card-text ms-3">Learn Ethical Hacking from scratch & All 5 phases of Penetration Testing.</p>
+             <button class="four-cards-button">Get Started <span><i class="fa-solid fa-arrow-right"></i></span></button>
+            </div>
+            </div>
+            </div>
+          <button class="btn  four-cards-second-button">Explore All Courses</button>
+          </div>
+        </div>
+        <!-- mission and goals css starts here -->
+         <div class="container-xxl">
+      <div class="row">
+        <div
+          class="col-12 d-flex align-items-center justify-content-center flex-column">
+          <p id="mission-para-first">Our Mission and Goals</p>
+          <p id="features-para-second">
+         Start connecting and learn smartly
+          </p>
+          <p class="features-para">
+           It is a long established fact that a reader will be distracted by the readable 
+          </p>
+          <p class="features-para">content of a page when looking at its layout.</p>
+        </div>
+      </div>
+    </div>
+    <!-- mission ke niche ka section starts here -->x
+      <div class="container-xxl">
+        <div class="row d-flex align-items-center justify-content-center">
+            <div class="col-12 col-lg-6 d-flex align-items-center justify-content-center flex-column mt-5">
+              <img width="70%" height="100%" src="images/tvTypeImage.png" alt="">
+            </div>
+             <div class="col-12 col-lg-6 ">
+              <div class="tv-right-content-main-div">
+              <div class="tv-right-content"><img src="images/tvRightContentIcon.png" alt=""></div>
+               <p class="tv-right-content-first-para mt-4">What is Lorem Ipsum?</p>
+               <p class="tv-color">Enim amet feugiat odio mattis pellentesque elit, vehicula in neque. Laoreet aliquam consectetur vestibulum et sed sed risus. Hendrerit diam risus velit, malesuada turpis ipsum, tellus convallis nibh.</p>
+              </div>
+              <div class="tv-right-content-main-second-div">
+              <div class="tv-right-content"><img src="images/tvRightContentIcon.png" alt=""></div>
+               <p class="tv-right-content-first-para mt-4">What is Lorem Ipsum?</p>
+               <p class="tv-color mb-5">Enim amet feugiat odio mattis pellentesque elit, vehicula in neque. Laoreet aliquam consectetur vestibulum et sed sed risus. Hendrerit diam risus velit, malesuada turpis ipsum, tellus convallis nibh.</p>
+              </div>
+                 <button type="button" class="btn" id="hero-second-button">
+            Get Started Now
+          </button>
+             </div>
+        </div>
+       </div>
+<!-- set up account section starts here -->
+ <div class="container-xxl">
+  <div class="row">
+    <div class="col-12 d-flex align-items-center justify-content-center flex-column">
+      <p class="set-account-first-para">Set up your account today and choose from </p>
+        <p class="set-account-second-para">130,000 online course content.</p> 
+        <div class="set-account-button-block">
+            <button class="btn set-account-btn">Explore All Courses</button>
+            <button class="btn set-account-btn-second">Get Started Now</button>
+          </button>
+        </div>
+          
+
+    </div>
+  </div>
+ </div>
+ <!-- get learning app today section starts here -->
+  <div class="container-xxl">
+    <div class="row">
+      <div class="col-12 col-lg-6 order-2 order-lg-1 d-flex align-items-center justify-content-center flex-column">
+        <p class="get-learning-first-para ">Get the learning app today</p>
+        <p class="get-learning-second-para ms-3">Check out our app library and download the one that <br> you want to learn anytime, anywhere.</p>
+        <div class="mt-4 me-4">
+          <img src="images/App Store.png" alt="">
+          <img src="images/Google Play.png" alt="">
+        </div>
+        <p class="get-color-para mt-4 ms-4">Enter your mobile number to get the app download link:</p>
+        <div class="d-flex">
+             <div class="input-group mobile-block ms-4">
+              <span class="input-group-text">+91</span>
+               <input type="tel" name="" id="mobile-number">
+             </div>
+             <button class="btn get-button">Send Link</button>
+        </div>
+       
+
+      </div>
+      <div class="col-12 col-lg-6 order-1 order-lg-2 mt-5">
+        <img class="mobile-first-image" src="images/blueMobile.png" alt="">
+        <img class="mobile-second-image" src="images/whiteMobile.png" alt="">
+      </div>
+    </div>
+  </div>
+  <!-- footer starts here -->
+   <div class="container-xxl">
+    <div class="row d-flex flex-column">
+      <div class="col">
+        <p class="footer-first-para">Trending Courses</p>
+        <p class="footer-second-para">Learn Ethical Hacking for Beginners | All about Data Structures & Algorithms Course | The Complete Front-End Web Development Course | Google Analytics Mastery Course | Mastery in Digital Marketing (Google Analytics + SEO) | Learn Ethical Hacking for Beginners | All about Data Structures & Algorithms Course | The Complete Front-End Web Development Course | Google Analytics Mastery Course | Mastery in Digital Marketing (Google Analytics + SEO)</p>
+      </div>
+      <div class="col">
+        <p class="footer-first-para">About Tutorials Freak</p>
+        <p class="footer-second-para">Elementum feugiat libero et eu iaculis turpis semper venenatis. Vel nulla commodo a, ultrices elit ut adipiscing augue sed. Hendrerit sociis nulla est sem metus est, tellus. In volutpat at risus elit sit purus tristique eget. Viverra senectus nibh enim, praesent. Massa venenatis tempus molestie faucibus. Nibh massa etiam donec sed amet sed platea interdum vel. Netus consectetur amet amet consectetur id viverra. Convallis molestie dictum quam ipsum eget.</p>
+      </div>
+    </div>
+   </div>
+    </div>
+  </body>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"
+  ></script>
+</html>

@@ -1,0 +1,257 @@
+.navbar-brand img{
+    width: 130px;
+    height: 45px;
+}
+.navbar{
+    font-size: 15px;
+    color: black;
+    font-weight: 600;
+}
+.navbar a{
+    color: black;
+}
+.fa-magnifying-glass{
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: #6B46FF;
+}
+#meraSearch{
+    position: relative;
+}
+.form-control{
+    width: 280px;
+}
+#meraSearch2{
+    width: 150px;
+    background-color: rgba(107, 70, 255, 1);
+}
+#meraSearch2::placeholder{
+       color: white;
+}
+#subscribe{
+    color: white;
+}
+.fa-globe{
+  font-size: 20px;
+  color: #6B46FF
+}
+.btn{
+    width: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* hero section css starts here */
+#parent-hero{
+    position: relative;
+}
+.btn-hero{
+    color: #6B46FF;
+    font-weight: 600;
+    font-size: 14px;
+    border: none;
+    border-radius: 10px;
+    position: absolute;
+    top: 15%;
+    left: 23%;
+}
+#hero-para-second {
+    font-size: 45px;
+    font-weight: 700;
+}
+#hero-para-third{
+    color: #475467;
+}
+#hero-second-button{
+    width: 30%;
+    margin-right: 30%;
+    color: white;
+    background-color: rgba(107, 70, 255, 1);
+}
+#heroImage img{
+    width: 100%;
+    height: 90%;
+}
+/* features css starts here */
+#features-para-first{
+    color: #6B46FF;
+    font-weight: 600;
+    font-size: 20px;
+}
+#features-para-second{
+    font-size: 30px;
+    font-weight: 700;
+}
+.features-para{
+     color: #475467;
+}
+/* features below css starts here */
+.award-circle{
+    background-color:#F4EBFF;
+    width: 60px;
+    border-radius: 50%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.card-text{
+    color: #475467;
+}
+/* explores wide range css starts here */
+#explore-first-para{
+    font-size: 25px;
+    font-weight: 700;
+}
+#explore-second-para{
+    margin-left: 50px;
+    color: #475467;
+
+}
+.explore-third-para{
+    display: flex;
+    margin-right: 70px;
+    color: #475467;
+}
+.explore-div{
+    background-color: #F4EBFF;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+.fa-check{
+    color: #6B46FF;
+    font-size: 15px;
+}
+#eclipse-second-large img{
+ width: 100%;
+ height: 100%;
+}
+#explore-button{
+    width: 30%;
+    margin-right:200px;
+    background-color: rgba(107, 70, 255, 1);
+    color: white;
+}
+/* four cards css starts here */
+.four-cards-button{
+    border-radius: 10px;
+    border: none;
+    margin-left: 10px;
+    color:  #6B46FF;
+    font-weight: 500;
+    padding: 6px 12px 6px 12px;
+}
+.four-cards-second-button{
+    width: 200px;
+    margin-top: 80px;
+    border: none;
+    border-radius: 3px;
+    background-color: rgba(107, 70, 255, 1);
+    color: white;
+}
+/* mission and goals css starts here */
+#mission-para-first{
+    color: #6B46FF;
+    font-weight: 600;
+    font-size: 20px;
+    margin-top: 100px;
+}
+/* mission ke niche ka part */
+.tv-right-content{
+    width: 40px;
+    height: 40px;
+    background-color: #efebff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.tv-right-content-first-para{
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+.tv-right-content-main-div{
+    margin-top: 10px;
+}
+.tv-right-content-main-second-div{
+    margin-top: 40px;
+}
+.tv-color{
+      color: #475467;
+}
+/* set up account css starts here */
+.set-account-first-para{
+    margin-top: 100px;
+    font-size: 28px;
+    font-weight: 700;
+}
+.set-account-second-para{
+    font-size: 28px;
+    font-weight: 700;
+}
+.set-account-btn{
+    width: 16%;
+    background-color: #FFFFFF;
+    color: black;
+    border: 1px solid #D0D5DD;
+}
+.set-account-btn-second{
+    width: 16%;
+    background-color: rgba(107, 70, 255, 1);
+    color:white;
+}
+.set-account-button-block{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 30px;
+}
+/* get learning css starts here */
+.get-learning-first-para{
+    margin-top: 100px;
+    font-size: 30px;
+    font-weight: 600;
+}
+.get-learning-second-para{
+    color: #475467;
+}
+#mobile-number{
+    border: 1px solid #ccd4e0;
+    outline: none;
+    border-radius: 0px 3px 3px 0px;
+}
+.get-button{
+    width: 150px;
+    background-color: rgba(107, 70, 255, 1);
+    color: white;
+}
+.mobile-first-image{
+    width: 290px;
+    margin-top: 20px;
+}
+.mobile-second-image{
+    width: 200px;
+    margin-top: 30px;
+}
+.get-color-para{
+    color: #475467; 
+}
+/* footer css starts here */
+.footer-first-para{
+     margin-top: 100px;
+     font-size: 25px;
+     font-weight: 600;
+     margin-left: 130px;
+}
+.footer-second-para{
+    margin-left: 130px;
+     color: #475467; 
+}
